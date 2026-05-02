@@ -1,0 +1,18 @@
+dataset,file,nodes,edges,sir_nodes,beta_columns,load_sec
+Adolescent_health,Adolescent health_withSIR.xlsx,2539,10455,2539,10,0.849
+Email,Email_withSIR.xlsx,1133,5451,1133,10,0.411
+Faa,Faa_withSIR.xlsx,1226,2408,1226,10,0.219
+Facebook,Facebook_withSIR.xlsx,4039,88234,4039,10,2.682
+Figeys,Figeys_withSIR.xlsx,2239,6432,2239,10,0.33
+FilmTrust,FilmTrust_withSIR.xlsx,610,1119,610,10,0.104
+GrQ,GrQ_withSIR.xlsx,5247,14488,5242,10,1.059
+Ham,Ham_withSIR.xlsx,2426,16631,2426,10,0.686
+Hep,Hep_withSIR.xlsx,9882,25977,9877,10,2.011
+LastFM,LastFM_withSIR.xlsx,7624,27806,7624,10,1.329
+NS,NS_withSIR.xlsx,1461,2742,1461,10,0.204
+Sex,Sex_withSIR.xlsx,10106,39016,10106,10,2.028
+chicago,chicago_withSIR.xlsx,12979,20627,12979,6,1.611
+jazz,jazz_withSIR.xlsx,198,2742,198,10,0.146
+powergrid,powergrid_withSIR.xlsx,4941,6594,4941,10,0.57
+stelzl,stelzl_withSIR.xlsx,1706,3155,1706,10,0.282
+vidal,vidal_withSIR.xlsx,3133,6149,3133,10,0.538
